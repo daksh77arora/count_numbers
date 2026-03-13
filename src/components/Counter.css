@@ -1,0 +1,106 @@
+.counter-card {
+  background: #1a1a2e;
+  border: 1px solid #ffffff18;
+  border-radius: 24px;
+  padding: 48px 56px;
+  text-align: center;
+  box-shadow: 0 24px 64px #00000055;
+  min-width: 320px;
+}
+
+.counter-title {
+  font-family: "Georgia", serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #888;
+  margin: 0 0 32px;
+}
+
+/* ── Display ── */
+.counter-display {
+  border-radius: 16px;
+  padding: 32px 24px 20px;
+  margin-bottom: 36px;
+  transition: background 0.3s, border-color 0.3s;
+  border: 2px solid transparent;
+}
+
+.counter-display.neutral  { background: #ffffff0d; border-color: #ffffff18; }
+.counter-display.positive { background: #00ff8811; border-color: #00ff8844; }
+.counter-display.negative { background: #ff444411; border-color: #ff444444; }
+
+.counter-value {
+  display: block;
+  font-size: 5rem;
+  font-weight: 700;
+  font-family: "Courier New", monospace;
+  line-height: 1;
+  transition: color 0.3s;
+}
+
+.neutral  .counter-value { color: #e0e0e0; }
+.positive .counter-value { color: #00ff88; }
+.negative .counter-value { color: #ff6b6b; }
+
+.counter-range {
+  display: block;
+  font-size: 0.72rem;
+  color: #555;
+  margin-top: 10px;
+  letter-spacing: 0.05em;
+}
+
+/* ── Buttons ── */
+.counter-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1.4rem;
+  font-weight: 700;
+  transition: transform 0.1s, opacity 0.2s, background 0.2s;
+  padding: 0;
+}
+
+.btn:active:not(:disabled) { transform: scale(0.94); }
+.btn:disabled { opacity: 0.25; cursor: not-allowed; }
+
+.btn-decrement,
+.btn-increment {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.btn-decrement { background: #ff6b6b22; color: #ff6b6b; border: 2px solid #ff6b6b55; }
+.btn-decrement:hover:not(:disabled) { background: #ff6b6b44; }
+
+.btn-increment { background: #00ff8822; color: #00ff88; border: 2px solid #00ff8855; }
+.btn-increment:hover:not(:disabled) { background: #00ff8844; }
+
+.btn-reset {
+  padding: 0 20px;
+  height: 60px;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: #ffffff0d;
+  color: #888;
+  border: 2px solid #ffffff18;
+  border-radius: 12px;
+}
+.btn-reset:hover { background: #ffffff18; color: #ccc; }
+
+/* ── Limit message ── */
+.limit-msg {
+  margin-top: 20px;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: #ff6b6b;
+}
